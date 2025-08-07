@@ -1,0 +1,30 @@
+img{
+    margin: 0 auto;
+    width: 50%;
+    height: 50%;
+}
+
+header{
+    background-color: #40E0D0;
+    padding: 20px;
+}
+
+#titulo-principal{
+    font-size: 60px;
+    margin-bottom: 16px;
+    font-style: italic;
+    text-decoration: underline;
+}
+
+section{
+    border-bottom: 1px solid black;
+    padding: 20px;
+    width: 100%;
+}
+
+li{
+    color: darkblue;
+    margin-top: 6px;
+    margin-left: 20px;
+}
+
